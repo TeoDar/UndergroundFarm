@@ -1,8 +1,6 @@
-# Underground Farm — Underground Crops
+# Underground Farm
 
 Adds the ability to grow plants in vanilla farm plots underground by adding underground versions of the same seeds.
-
----
 
 ## ✨ Features
 
@@ -13,8 +11,6 @@ Adds the ability to grow plants in vanilla farm plots underground by adding unde
 - 📖 **Follows vanilla progression** — unlocked alongside normal crops in the Seeds crafting skill
 - ✅ **XML-only** — no DLL, no Harmony patches
 - ✅ **Compatible with existing saves**
-
----
 
 ## 📥 Installation
 
@@ -44,16 +40,12 @@ Adds the ability to grow plants in vanilla farm plots underground by adding unde
 
 > ✅ No additional configuration is required.
 
----
-
 ## 🔧 Compatibility
 
 - ✅ Tested for **7 Days to Die 3.0**
 - ✅ Works in **singleplayer**
 - 🌐 For **multiplayer servers**, the mod must be installed on the server
 - ✅ Compatible with most mods **unless they also modify** crop blocks or seed recipes
-
----
 
 ## 🛠️ Crafting Recipes
 
@@ -68,8 +60,6 @@ To create **1 underground seed**, combine in a crafting station:
 
 *Example: 1× Aloe Leaf + 10× Rotten Flesh + 5× Bone + 1× Water Jar = 1× Underground Aloe Seed*
 
----
-
 ## 🗑️ Removal
 
 Simply delete:
@@ -82,21 +72,15 @@ from your game folder.
 
 > ✅ No save reset is required.
 
----
-
 ## 📜 Changelog
 
 | Version | Changes |
 |---------|---------|
 | 1.0     | Full rewrite for 7DTD 3.0. New early-game recipes. Auto-replant for all crops. |
 
----
-
 ## 👏 Credits
 
 - **Original concept:** MonkeyMan
 - **Rework & updates:** TeosDart
-
----
 
 **Made with ❤️ for the 7 Days to Die community**
