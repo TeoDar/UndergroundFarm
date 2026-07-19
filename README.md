@@ -1,13 +1,5 @@
 # Underground Farm — Underground Crops
 
-[![Version](https://img.shields.io/badge/version-1.0-brightgreen)](ModInfo.xml)
-<a href="https://7daystodie.com"><img src="https://img.shields.io/badge/7%20Days%20To%20Die-3.0%2B-blue" alt="Game"></a>
-<a href="Config/blocks.xml"><img src="https://img.shields.io/badge/mod-XML%20only-orange" alt="Mod"></a>
-
----
-
-## 📋 Description
-
 Adds the ability to grow plants in vanilla farm plots underground by adding underground versions of the same seeds.
 
 ---
