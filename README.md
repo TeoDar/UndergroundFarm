@@ -56,9 +56,9 @@ To create **1 underground seed**, combine in a crafting station:
 | Regular crop of the same type | 1 |
 | Rotten Flesh | 10 |
 | Bone | 5 |
-| Water Jar | 1 |
+| Boiled Water | 1 |
 
-*Example: 1× Aloe Leaf + 10× Rotten Flesh + 5× Bone + 1× Water Jar = 1× Underground Aloe Seed*
+*Example: 1× Aloe Leaf + 10× Rotten Flesh + 5× Bone + 1× Boiled Water = 1× Underground Aloe Seed*
 
 ## 🗑️ Removal
 
