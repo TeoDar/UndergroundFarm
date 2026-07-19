@@ -1,0 +1,77 @@
+<config>
+	<append xpath="/items">
+		<item name="plantedYucca1Underground">
+			<property name="CustomIcon" value="plantedYucca1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedCotton1Underground">
+			<property name="CustomIcon" value="plantedCotton1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedCoffee1Underground">
+			<property name="CustomIcon" value="plantedCoffee1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedGoldenrod1Underground">
+			<property name="CustomIcon" value="plantedGoldenrod1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedAloe1Underground">
+			<property name="CustomIcon" value="plantedAloe1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedBlueberry1Underground">
+			<property name="CustomIcon" value="plantedBlueberry1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedPotato1Underground">
+			<property name="CustomIcon" value="plantedPotato1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedChrysanthemum1Underground">
+			<property name="CustomIcon" value="plantedChrysanthemum1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedCorn1Underground">
+			<property name="CustomIcon" value="plantedCorn1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedGraceCorn1Underground">
+			<property name="CustomIcon" value="plantedCorn1"/>
+			<property name="CustomIconTint" value="#d0a7a7"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedHop1Underground">
+			<property name="CustomIcon" value="plantedHop1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+		<item name="plantedPumpkin1Underground">
+			<property name="CustomIcon" value="plantedPumpkin1"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Meshfile" value="Items/Misc/sack_defaultPrefab.prefab"/>
+			<property name="HoldType" value="45"/>
+		</item>
+	</append>
+</config>

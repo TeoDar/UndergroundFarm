@@ -18,7 +18,7 @@
 			<property name="Tags" value="seedSkill"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plant_yucca_sproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plant_yucca_sproutPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="LightLevelGrow" value="0"/>
 				<property name="LightLevelStay" value="0"/>
@@ -31,7 +31,7 @@
 		<block name="plantedYucca2Underground">
 			<property name="Extends" value="plantedYucca1Underground"/>
 			<property name="CreativeMode" value="None"/>
-			<property name="Model" value="Entities/Plants/plant_yucca_growthPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plant_yucca_growthPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Yucca3UndergroundHarvest"/>
 			</property>
@@ -45,7 +45,7 @@
 			<property name="DescriptionKey" value="Yucca3UndergroundHarvestDesc"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plant_yucca_harvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plant_yucca_harvestPrefab.prefab"/>
 			<drop event="Harvest" name="foodCropYuccaFruit" count="1" tag="cropHarvest"/>
 			<drop event="Harvest" name="foodCropYuccaFruit" prob="0.5" count="1" tag="bonusCropHarvest"/>
 			<drop event="Harvest" name="foodCropYuccaFruit" count="1" tag="farmerBonusHarvest"/>
@@ -60,7 +60,7 @@
 			<property name="DescriptionKey" value="undergroundPlantDesc"/>
 			<property name="CreativeMode" value="Player"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantCottonSproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantCottonSproutPrefab.prefab"/>
 			<property name="UnlockedBy" value="craftingSeeds"/>
 			<property name="PlaceAsRandomRotation" value="true"/>
 			<property name="Tags" value="seedSkill"/>
@@ -76,7 +76,7 @@
 		<block name="plantedCotton2Underground">
 			<property name="Extends" value="plantedCotton1Underground"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantCottonGrowthPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantCottonGrowthPrefab.prefab"/>
 			<property name="CreativeMode" value="None"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Cotton3UndergroundHarvest"/>
@@ -87,7 +87,7 @@
 		<block name="Cotton3UndergroundHarvest">
 			<property name="Extends" value="cropsHarvestableMaster"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantCottonHarvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantCottonHarvestPrefab.prefab"/>
 			<property name="DescriptionKey" value="Cotton3UndergroundHarvestDesc"/>
 			<property name="CanPickup" value="false"/>		
 			<property name="CreativeMode" value="None"/>
@@ -104,7 +104,7 @@
 			<property name="CustomIcon" value="plantedCoffee1"/>
 			<property name="CustomIconTint" value="a0a0ff"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantCoffee_SproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantCoffee_SproutPrefab.prefab"/>
 			<property name="DescriptionKey" value="undergroundPlantDesc"/>
 			<property name="CreativeMode" value="Player"/>
 			<property name="UnlockedBy" value="craftingSeeds"/>
@@ -122,7 +122,7 @@
 		<block name="plantedCoffee2Underground">
 			<property name="Extends" value="plantedCoffee1Underground"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantCoffee_GrowingPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantCoffee_GrowingPrefab.prefab"/>
 			<property name="CreativeMode" value="None"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Coffee3UndergroundHarvest"/>
@@ -133,7 +133,7 @@
 		<block name="Coffee3UndergroundHarvest">
 			<property name="Extends" value="cropsHarvestableMaster"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantCoffeePlant_Prefab"/>
+			<property name="Model" value="@:Entities/Plants/plantCoffeePlant_Prefab.prefab"/>
 			<property name="CanPickup" value="false"/>		
 			<property name="CreativeMode" value="None"/>
 			<property name="DescriptionKey" value="Coffee3UndergroundHarvestDesc"/>
@@ -199,7 +199,7 @@
 			<property name="Tags" value="seedSkill"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plant_aloe1_Prefab"/>
+			<property name="Model" value="@:Entities/Plants/plant_aloe1_Prefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="LightLevelGrow" value="0"/>
 				<property name="LightLevelStay" value="0"/>
@@ -212,7 +212,7 @@
 		<block name="plantedAloe2Underground">
 			<property name="Extends" value="plantedAloe1Underground"/>
 			<property name="CreativeMode" value="None"/>
-			<property name="Model" value="Entities/Plants/plant_aloe2_Prefab"/>
+			<property name="Model" value="@:Entities/Plants/plant_aloe2_Prefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Aloe3UndergroundHarvest"/>
 			</property>
@@ -226,7 +226,7 @@
 			<property name="DescriptionKey" value="Aloe3UndergroundHarvestDesc"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plant_aloe_harvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plant_aloe_harvestPrefab.prefab"/>
 			<drop event="Harvest" name="resourceCropAloeLeaf" count="1" tag="cropHarvest"/>
 			<drop event="Harvest" name="resourceCropAloeLeaf" prob="0.5" count="1" tag="bonusCropHarvest"/>
 			<drop event="Harvest" name="resourceCropAloeLeaf" count="1" tag="farmerBonusHarvest"/>
@@ -244,7 +244,7 @@
 			<property name="PlaceAsRandomRotation" value="true"/>
 			<property name="Tags" value="seedSkill"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/blueberry_plant_sproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/blueberry_plant_sproutPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="LightLevelGrow" value="0"/>
 				<property name="LightLevelStay" value="0"/>
@@ -258,7 +258,7 @@
 			<property name="Extends" value="plantedBlueberry1Underground"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/blueberry_plant_growthPrefab"/>
+			<property name="Model" value="@:Entities/Plants/blueberry_plant_growthPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Blueberry3UndergroundHarvest"/>
 			</property>
@@ -271,7 +271,7 @@
 			<property name="CreativeMode" value="None"/>
 			<property name="DescriptionKey" value="Blueberry3UndergroundHarvestDesc"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/blueberry_plant_harvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/blueberry_plant_harvestPrefab.prefab"/>
 			<drop event="Harvest" name="foodCropBlueberries" count="1" tag="cropHarvest"/>
 			<drop event="Harvest" name="foodCropBlueberries" prob="0.5" count="1" tag="bonusCropHarvest"/>
 			<drop event="Harvest" name="foodCropBlueberries" count="1" tag="farmerBonusHarvest"/>
@@ -289,7 +289,7 @@
 			<property name="PlaceAsRandomRotation" value="true"/>
 			<property name="Tags" value="seedSkill"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/potato_plant_sproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/potato_plant_sproutPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="LightLevelGrow" value="0"/>
 				<property name="LightLevelStay" value="0"/>
@@ -303,7 +303,7 @@
 			<property name="Extends" value="plantedPotato1Underground"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/potato_plant_growthPrefab"/>
+			<property name="Model" value="@:Entities/Plants/potato_plant_growthPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Potato3UndergroundHarvest"/>
 			</property>
@@ -316,7 +316,7 @@
 			<property name="CreativeMode" value="None"/>
 			<property name="DescriptionKey" value="Potato3UndergroundHarvestDesc"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/potato_plant_harvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/potato_plant_harvestPrefab.prefab"/>
 			<drop event="Harvest" name="foodCropPotato" count="1" tag="cropHarvest"/>
 			<drop event="Harvest" name="foodCropPotato" prob="0.5" count="1" tag="bonusCropHarvest"/>
 			<drop event="Harvest" name="foodCropPotato" count="1" tag="farmerBonusHarvest"/>
@@ -378,7 +378,7 @@
 			<property name="Tags" value="seedSkill"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/OutdoorDecor/cornStalkGreenSmallPrefab"/>
+			<property name="Model" value="@:Entities/OutdoorDecor/cornStalkGreenSmallPrefab.prefab"/>
 			<property name="ModelOffset" value="0,0,0"/>
 			<property name="MultiBlockDim" value="1,3,1"/>
 			<property name="Place" value="Door"/>
@@ -395,7 +395,7 @@
 			<property name="Extends" value="plantedCorn1Underground"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/OutdoorDecor/cornStalkGreenMediumPrefab"/>
+			<property name="Model" value="@:Entities/OutdoorDecor/cornStalkGreenMediumPrefab.prefab"/>
 			<property name="MultiBlockDim" value="1,3,1"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Corn3UndergroundHarvest"/>
@@ -410,7 +410,7 @@
 			<property name="DescriptionKey" value="Corn3UndergroundHarvestDesc"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/OutdoorDecor/cornStalkGreenPrefab"/>
+			<property name="Model" value="@:Entities/OutdoorDecor/cornStalkGreenPrefab.prefab"/>
 			<property name="ModelOffset" value="0,0,0"/>
 			<property name="MultiBlockDim" value="1,3,1"/>
 			<drop event="Harvest" name="foodCropCorn" count="1" tag="cropHarvest"/>
@@ -431,7 +431,7 @@
 			<property name="Tags" value="seedSkill"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/OutdoorDecor/cornStalkSuperSmallPrefab"/>
+			<property name="Model" value="@:Entities/OutdoorDecor/cornStalkSuperSmallPrefab.prefab"/>
 			<property name="ModelOffset" value="0,0,0"/>
 			<property name="MultiBlockDim" value="1,3,1"/>
 			<property name="Place" value="Door"/>
@@ -448,7 +448,7 @@
 			<property name="Extends" value="plantedGraceCorn1Underground"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/OutdoorDecor/cornStalkSuperMediumPrefab"/>
+			<property name="Model" value="@:Entities/OutdoorDecor/cornStalkSuperMediumPrefab.prefab"/>
 			<property name="MultiBlockDim" value="1,3,1"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="GraceCorn3UndergroundHarvest"/>
@@ -463,7 +463,7 @@
 			<property name="CanPickup" value="false"/>		
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/OutdoorDecor/cornStalkSuperPrefab"/>
+			<property name="Model" value="@:Entities/OutdoorDecor/cornStalkSuperPrefab.prefab"/>
 			<property name="ModelOffset" value="0,0,0"/>
 			<property name="MultiBlockDim" value="1,3,1"/>
 			<drop event="Harvest" name="foodCropGraceCorn" count="1" tag="cropHarvest"/>
@@ -478,7 +478,7 @@
 			<property name="CustomIcon" value="plantedHop1"/>
 			<property name="CustomIconTint" value="a0a0ff"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantHopsSproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantHopsSproutPrefab.prefab"/>
 			<property name="DescriptionKey" value="undergroundPlantDesc"/>
 			<property name="CreativeMode" value="Player"/>
 			<property name="UnlockedBy" value="craftingSeeds"/>
@@ -500,7 +500,7 @@
 			<property name="Extends" value="plantedHop1Underground"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantHopsGrowthPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantHopsGrowthPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Hop3UndergroundHarvest"/>
 			</property>
@@ -510,7 +510,7 @@
 		<block name="Hop3UndergroundHarvest">
 			<property name="Extends" value="cropsHarvestableMaster"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/plantHopsHarvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/plantHopsHarvestPrefab.prefab"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="DescriptionKey" value="Hop3UndergroundHarvestDesc"/>
 			<property name="CanPickup" value="false"/>		
@@ -532,7 +532,7 @@
 			<property name="Tags" value="seedSkill"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/pumpkinSproutPrefab"/>
+			<property name="Model" value="@:Entities/Plants/pumpkinSproutPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="LightLevelGrow" value="0"/>
 				<property name="LightLevelStay" value="0"/>
@@ -545,7 +545,7 @@
 		<block name="plantedPumpkin2Underground">
 			<property name="Extends" value="plantedPumpkin1Underground"/>
 			<property name="CreativeMode" value="None"/>
-			<property name="Model" value="Entities/Plants/pumpkinGrowthPrefab"/>
+			<property name="Model" value="@:Entities/Plants/pumpkinGrowthPrefab.prefab"/>
 			<property class="PlantGrowing">
 				<property name="Next" value="Pumpkin3UndergroundHarvest"/>
 			</property>
@@ -558,7 +558,7 @@
 			<property name="DescriptionKey" value="Pumpkin3UndergroundHarvestDesc"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
-			<property name="Model" value="Entities/Plants/pumpkinHarvestPrefab"/>
+			<property name="Model" value="@:Entities/Plants/pumpkinHarvestPrefab.prefab"/>
 			<drop event="Harvest" name="foodCropPumpkin" count="1" tag="cropHarvest"/>
 			<drop event="Harvest" name="foodCropPumpkin" prob="0.5" count="1" tag="bonusCropHarvest"/>
 			<drop event="Harvest" name="foodCropPumpkin" count="1" tag="farmerBonusHarvest"/>
