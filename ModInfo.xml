@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="UndergroundFarm"/>
+	<DisplayName value="Underground Farm" />
+	<Description value="Adds the ability to grow plants in vanilla fields underground by adding the same type of underground seeds. Auto-replant on harvest." />
+	<Author value="TeosDart" />
+	<Version value="1.0" />
+</xml>

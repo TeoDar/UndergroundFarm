@@ -1,0 +1,571 @@
+<config>
+	<insertBefore xpath="/blocks/block[@name='plantedMushroom3HarvestPlayer']/drop[@event='Destroy']">
+		<!-- When crop is harvested, the crop is reseeded instead of being destroyed -->
+		<property name="DowngradeBlock" value="plantedMushroom1"/>
+	</insertBefore>
+	<remove xpath="/blocks/block[@name='plantedMushroom3HarvestPlayer']/drop[@event='Destroy']"/>
+	<!-- Removes destroy command when crops are harvested -->
+	<append xpath="/blocks">
+
+		<block name="plantedYucca1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedYucca1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plant_yucca_sproutPrefab"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedYucca2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedYucca1Underground" count="1"/>
+		</block>
+
+		<block name="plantedYucca2Underground">
+			<property name="Extends" value="plantedYucca1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Model" value="Entities/Plants/plant_yucca_growthPrefab"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Yucca3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedYucca1Underground" count="1"/>
+		</block>
+
+		<block name="Yucca3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Yucca3UndergroundHarvestDesc"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plant_yucca_harvestPrefab"/>
+			<drop event="Harvest" name="foodCropYuccaFruit" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="foodCropYuccaFruit" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="foodCropYuccaFruit" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedYucca1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedYucca1Underground"/>
+		</block>
+
+		<block name="plantedCotton1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedCotton1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantCottonSproutPrefab"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedCotton2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedCotton1Underground" count="1"/>
+		</block>
+
+		<block name="plantedCotton2Underground">
+			<property name="Extends" value="plantedCotton1Underground"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantCottonGrowthPrefab"/>
+			<property name="CreativeMode" value="None"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Cotton3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedCotton1Underground" count="1"/>
+		</block>
+
+		<block name="Cotton3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantCottonHarvestPrefab"/>
+			<property name="DescriptionKey" value="Cotton3UndergroundHarvestDesc"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<drop event="Harvest" name="resourceCropCottonPlant" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="resourceCropCottonPlant" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="resourceCropCottonPlant" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedCotton1Underground" count="1" tag="farmerBonusSeed"/>			
+			<property name="DowngradeBlock" value="plantedCotton1Underground"/>
+			<property name="Texture" value="363"/>
+		</block>
+
+		<block name="plantedCoffee1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedCoffee1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantCoffee_SproutPrefab"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedCoffee2Underground"/>
+			</property>
+			<property name="CraftingIngredientTime" value="5"/>
+			<drop event="Destroy" name="plantedCoffee1Underground" count="1"/>
+		</block>
+
+		<block name="plantedCoffee2Underground">
+			<property name="Extends" value="plantedCoffee1Underground"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantCoffee_GrowingPrefab"/>
+			<property name="CreativeMode" value="None"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Coffee3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedCoffee1Underground" count="1"/>
+		</block>
+
+		<block name="Coffee3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantCoffeePlant_Prefab"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Coffee3UndergroundHarvestDesc"/>
+			<drop event="Harvest" name="resourceCropCoffeeBeans" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="resourceCropCoffeeBeans" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="resourceCropCoffeeBeans" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedCoffee1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedCoffee1Underground"/>
+		</block>
+
+		<block name="plantedGoldenrod1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedGoldenrod1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="Texture" value="401"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="CreativeMode" value="Player"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedGoldenrod2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedGoldenrod1Underground" count="1"/>
+		</block>
+
+		<block name="plantedGoldenrod2Underground">
+			<property name="Extends" value="plantedGoldenrod1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="CustomIcon" value="plantedGoldenrod1"/>
+			<property name="Texture" value="402"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Goldenrod3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedGoldenrod1Underground" count="1"/>
+		</block>
+
+		<block name="Goldenrod3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CustomIcon" value="plantedGoldenrod3HarvestPlayer"/>
+			<property name="Texture" value="362"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Goldenrod3UndergroundHarvestDesc"/>
+			<drop event="Harvest" name="resourceCropGoldenrodPlant" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="resourceCropGoldenrodPlant" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="resourceCropGoldenrodPlant" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedGoldenrod1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedGoldenrod1Underground"/>
+		</block>
+
+		<block name="plantedAloe1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedAloe1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plant_aloe1_Prefab"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedAloe2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedAloe1Underground" count="1"/>
+		</block>
+
+		<block name="plantedAloe2Underground">
+			<property name="Extends" value="plantedAloe1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Model" value="Entities/Plants/plant_aloe2_Prefab"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Aloe3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedAloe1Underground" count="1"/>
+		</block>
+
+		<block name="Aloe3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Aloe3UndergroundHarvestDesc"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plant_aloe_harvestPrefab"/>
+			<drop event="Harvest" name="resourceCropAloeLeaf" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="resourceCropAloeLeaf" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="resourceCropAloeLeaf" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedAloe1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedAloe1Underground"/>
+		</block>
+
+		<block name="plantedBlueberry1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedBlueberry1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/blueberry_plant_sproutPrefab"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedBlueberry2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedBlueberry1Underground" count="1"/>
+		</block>
+
+		<block name="plantedBlueberry2Underground">
+			<property name="Extends" value="plantedBlueberry1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/blueberry_plant_growthPrefab"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Blueberry3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedBlueberry1Underground" count="1"/>
+		</block>
+
+		<block name="Blueberry3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Blueberry3UndergroundHarvestDesc"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/blueberry_plant_harvestPrefab"/>
+			<drop event="Harvest" name="foodCropBlueberries" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="foodCropBlueberries" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="foodCropBlueberries" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedBlueberry1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedBlueberry1Underground"/>
+		</block>
+
+		<block name="plantedPotato1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedPotato1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/potato_plant_sproutPrefab"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedPotato2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedPotato1Underground" count="1"/>
+		</block>
+
+		<block name="plantedPotato2Underground">
+			<property name="Extends" value="plantedPotato1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/potato_plant_growthPrefab"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Potato3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedPotato1Underground" count="1"/>
+		</block>
+
+		<block name="Potato3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Potato3UndergroundHarvestDesc"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/potato_plant_harvestPrefab"/>
+			<drop event="Harvest" name="foodCropPotato" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="foodCropPotato" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="foodCropPotato" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedPotato1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedPotato1Underground"/>
+		</block>
+
+		<block name="plantedChrysanthemum1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedChrysanthemum1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="Texture" value="550"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedChrysanthemum2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedChrysanthemum1Underground" count="1"/>
+		</block>
+
+		<block name="plantedChrysanthemum2Underground">
+			<property name="Extends" value="plantedChrysanthemum1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="CustomIcon" value="plantedChrysanthemum1"/>
+			<property name="Texture" value="551"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Chrysanthemum3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedChrysanthemum1Underground" count="1"/>
+		</block>
+
+		<block name="Chrysanthemum3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="Texture" value="244"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Chrysanthemum3UndergroundHarvestDesc"/>
+			<drop event="Harvest" name="resourceCropChrysanthemumPlant" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="resourceCropChrysanthemumPlant" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="resourceCropChrysanthemumPlant" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedChrysanthemum1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedChrysanthemum1Underground"/>
+		</block>
+
+		<block name="plantedCorn1Underground"> 
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedCorn1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/OutdoorDecor/cornStalkGreenSmallPrefab"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,3,1"/>
+			<property name="Place" value="Door"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedCorn2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedCorn1Underground" count="1"/>
+		</block>
+
+		<block name="plantedCorn2Underground">
+			<property name="Extends" value="plantedCorn1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/OutdoorDecor/cornStalkGreenMediumPrefab"/>
+			<property name="MultiBlockDim" value="1,3,1"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Corn3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedCorn1Underground" count="1"/>
+		</block>
+
+		<block name="Corn3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Corn3UndergroundHarvestDesc"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/OutdoorDecor/cornStalkGreenPrefab"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,3,1"/>
+			<drop event="Harvest" name="foodCropCorn" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="foodCropCorn" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="foodCropCorn" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedCorn1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedCorn1Underground"/>
+		</block>
+
+		<block name="plantedGraceCorn1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedCorn1"/> 
+			<property name="CustomIconTint" value="#d0a7a7"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="UnlockedBy" value="plantedGraceCorn1Schematic"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/OutdoorDecor/cornStalkSuperSmallPrefab"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,3,1"/>
+			<property name="Place" value="Door"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedGraceCorn2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedGraceCorn1Underground" count="1"/>
+		</block>
+
+		<block name="plantedGraceCorn2Underground">
+			<property name="Extends" value="plantedGraceCorn1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/OutdoorDecor/cornStalkSuperMediumPrefab"/>
+			<property name="MultiBlockDim" value="1,3,1"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="GraceCorn3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedGraceCorn1Underground" count="1"/>
+		</block>
+
+		<block name="GraceCorn3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="GraceCorn3UndergroundHarvestDesc"/>
+			<property name="CanPickup" value="false"/>		
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/OutdoorDecor/cornStalkSuperPrefab"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,3,1"/>
+			<drop event="Harvest" name="foodCropGraceCorn" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="foodCropGraceCorn" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="foodCropGraceCorn" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedGraceCorn1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedGraceCorn1Underground"/>
+		</block>
+
+		<block name="plantedHop1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedHop1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantHopsSproutPrefab"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedHop2Underground"/>
+			</property>
+			<property name="EconomicValue" value="250"/>
+			<property name="EconomicBundleSize" value="1"/>
+			<property name="SellableToTrader" value="false"/>
+			<drop event="Destroy" name="plantedHop1Underground" count="1"/>
+		</block>
+
+		<block name="plantedHop2Underground">
+			<property name="Extends" value="plantedHop1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantHopsGrowthPrefab"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Hop3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedHop1Underground" count="1"/>
+		</block>
+
+		<block name="Hop3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/plantHopsHarvestPrefab"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Hop3UndergroundHarvestDesc"/>
+			<property name="CanPickup" value="false"/>		
+			<drop event="Harvest" name="resourceCropHopsFlower" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="resourceCropHopsFlower" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="resourceCropHopsFlower" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedHop1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedHop1Underground"/>
+		</block>
+
+		<block name="plantedPumpkin1Underground">
+			<property name="Extends" value="cropsGrowingMaster"/>
+			<property name="CustomIcon" value="plantedPumpkin1"/>
+			<property name="CustomIconTint" value="a0a0ff"/>
+			<property name="DescriptionKey" value="undergroundPlantDesc"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="craftingSeeds"/>
+			<property name="PlaceAsRandomRotation" value="true"/>
+			<property name="Tags" value="seedSkill"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/pumpkinSproutPrefab"/>
+			<property class="PlantGrowing">
+				<property name="LightLevelGrow" value="0"/>
+				<property name="LightLevelStay" value="0"/>
+				<property name="FertileLevel" value="15"/>
+				<property name="Next" value="plantedPumpkin2Underground"/>
+			</property>
+			<drop event="Destroy" name="plantedPumpkin1Underground" count="1"/>
+		</block>
+
+		<block name="plantedPumpkin2Underground">
+			<property name="Extends" value="plantedPumpkin1Underground"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="Model" value="Entities/Plants/pumpkinGrowthPrefab"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="Pumpkin3UndergroundHarvest"/>
+			</property>
+			<drop event="Destroy" name="plantedPumpkin1Underground" count="1"/>
+		</block>
+
+		<block name="Pumpkin3UndergroundHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="CreativeMode" value="None"/>
+			<property name="DescriptionKey" value="Pumpkin3UndergroundHarvestDesc"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="Entities/Plants/pumpkinHarvestPrefab"/>
+			<drop event="Harvest" name="foodCropPumpkin" count="1" tag="cropHarvest"/>
+			<drop event="Harvest" name="foodCropPumpkin" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Harvest" name="foodCropPumpkin" count="1" tag="farmerBonusHarvest"/>
+			<drop event="Harvest" name="plantedPumpkin1Underground" count="1" tag="farmerBonusSeed"/>
+			<property name="DowngradeBlock" value="plantedPumpkin1Underground"/>		
+		</block>
+
+	</append>
+	
+</config>
